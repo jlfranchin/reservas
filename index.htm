@@ -6,6 +6,7 @@ const checkboxes = document.querySelectorAll('input[type="checkbox"]');
 async function carregar() {
   const resposta = await fetch(URL);
   const dados = await resposta.json();
+  alert("abrir na planilha!");
 
   checkboxes.forEach(cb => {
     cb.checked = dados.includes(cb.value);
